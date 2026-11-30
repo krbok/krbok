@@ -90,10 +90,8 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=krbok&show_icons=true&include_all_commits=true&hide=stars&hide_rank=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="170" src="https://streak-stats.demolab.com?user=krbok&theme=tokyonight&hide_border=true" alt="Contribution streak" />
-
-<br /><br />
+<img width="49%" src="https://raw.githubusercontent.com/krbok/krbok/output/activity.svg" alt="Contributions in the last 12 months, best week and busiest day" />
+<img width="49%" src="https://streak-stats.demolab.com?user=krbok&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/krbok/krbok/output/github-contribution-grid-snake-dark.svg" />
