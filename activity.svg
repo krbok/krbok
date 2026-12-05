@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="Contribution activity for krbok">
+  <rect width="495" height="195" rx="4.5" fill="#1a1b27"/>
+  <line x1="165" y1="28" x2="165" y2="170" stroke="#e4e2e2" stroke-width="1"/>
+  <line x1="330" y1="28" x2="330" y2="170" stroke="#e4e2e2" stroke-width="1"/>
+  
+  <g transform="translate(82.5,0)" text-anchor="middle" font-family="'Segoe UI', Ubuntu, sans-serif">
+    <text y="84" font-size="28" font-weight="700" fill="#70a5fd">496</text>
+    <text y="114" font-size="14" font-weight="400" fill="#70a5fd">Best Week</text>
+    <text y="140" font-size="12" fill="#38bdae">Week of Nov 22</text>
+  </g>
+  
+  <g transform="translate(247.5,0)" text-anchor="middle" font-family="'Segoe UI', Ubuntu, sans-serif">
+    <text y="88" font-size="34" font-weight="700" fill="#bf91f3">2,920</text>
+    <text y="122" font-size="15" font-weight="700" fill="#bf91f3">Last 12 Months</text>
+    <text y="146" font-size="12" fill="#38bdae">Nov 2025 - Dec 2026</text>
+  </g>
+  
+  <g transform="translate(412.5,0)" text-anchor="middle" font-family="'Segoe UI', Ubuntu, sans-serif">
+    <text y="84" font-size="28" font-weight="700" fill="#70a5fd">228</text>
+    <text y="114" font-size="14" font-weight="400" fill="#70a5fd">Busiest Day</text>
+    <text y="140" font-size="12" fill="#38bdae">Nov 30</text>
+  </g>
+</svg>
